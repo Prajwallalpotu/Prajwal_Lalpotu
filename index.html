@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prajwal Lalpotu — Software Developer · GenAI & Full-Stack</title>
+  <meta name="description" content="Prajwal Lalpotu — Software Developer at Persistent Systems building enterprise GenAI assistants and full-stack products. Hackathon winner, Springer-published, and the guy who ran 23 km on his 23rd birthday." />
+  <meta name="theme-color" content="#0c0b0a" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Prajwal Lalpotu — The Long Run" />
+  <meta property="og:description" content="GenAI & full-stack developer. Say it. Do it. Ship it." />
+  <meta property="og:image" content="https://prajwallalpotu.github.io/Prajwal_Lalpotu/assets/img/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.classList.add("js");setTimeout(function(){if(window.__booted)return;document.documentElement.classList.add("reveal-all");var l=document.querySelector(".loader");l&&l.remove();document.body.classList.remove("is-loading")},5000);</script>
+</head>
+<body class="is-loading">
+  <a class="skip" href="#about">Skip to content</a>
+
+  <!-- ============ LOADER: race countdown ============ -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader-bib">
+      <span class="mono">BIB</span>
+      <strong>B‑23</strong>
+      <span class="mono">THE LONG RUN · PUNE</span>
+    </div>
+    <div class="loader-count"><span data-count>On your marks</span></div>
+    <div class="loader-bar"><i></i></div>
+  </div>
+
+  <!-- ============ CURSOR ============ -->
+  <div class="cursor is-hidden" aria-hidden="true"><div class="cursor-ring"><span class="cursor-label"></span></div><div class="cursor-dot"></div></div>
+
+  <!-- ============ RUN HUD (sport-watch) ============ -->
+  <header class="hud">
+    <a href="#start" class="hud-logo" data-cursor="Top" aria-label="Back to start">
+      <span class="logo-mark">PL</span>
+      <span class="logo-name">Prajwal<br />Lalpotu</span>
+    </a>
+    <div class="hud-watch" aria-hidden="true">
+      <div><span class="mono">DIST</span><b data-hud="dist">00.00</b><span class="mono">KM</span></div>
+      <div class="hud-hide-sm"><span class="mono">PACE</span><b data-hud="pace">–'––"</b><span class="mono">/KM</span></div>
+      <div><span class="mono">HR</span><b data-hud="hr">072</b><span class="mono heart">♥</span></div>
+      <div class="hud-hide-sm"><span class="mono">TIME</span><b data-hud="time">00:00</b></div>
+    </div>
+    <div class="hud-actions">
+      <button class="hud-btn" data-open-palette data-cursor="Menu" aria-label="Open command menu"><span class="kbd">⌘K</span><span class="hud-hide-sm">Menu</span></button>
+      <a class="hud-btn hud-btn--solid" href="assets/Prajwal_Lalpotu_Resume.pdf" download data-cursor="PDF">Resume ↓</a>
+    </div>
+  </header>
+
+  <!-- ============ ROUTE (checkpoint nav) ============ -->
+  <nav class="route" aria-label="Sections">
+    <div class="route-line"><i class="route-fill"></i><span class="route-runner"></span></div>
+    <ol>
+      <li><a href="#start" data-cursor="Go"><b>00</b><span>Start</span></a></li>
+      <li><a href="#about" data-cursor="Go"><b>03</b><span>Warm‑up</span></a></li>
+      <li><a href="#work" data-cursor="Go"><b>07</b><span>Day job</span></a></li>
+      <li><a href="#projects" data-cursor="Go"><b>11</b><span>Builds</span></a></li>
+      <li><a href="#podium" data-cursor="Go"><b>15</b><span>Podium</span></a></li>
+      <li><a href="#research" data-cursor="Go"><b>18</b><span>On record</span></a></li>
+      <li><a href="#life" data-cursor="Go"><b>21</b><span>Off the clock</span></a></li>
+      <li><a href="#finish" data-cursor="Go"><b>23</b><span>Finish</span></a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <!-- ================= KM 00 · START ================= -->
+    <section id="start" class="hero" data-km="0">
+      <svg class="hero-track" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g fill="none" stroke="currentColor">
+          <ellipse cx="800" cy="980" rx="980" ry="520" />
+          <ellipse cx="800" cy="980" rx="900" ry="460" />
+          <ellipse cx="800" cy="980" rx="820" ry="400" />
+          <ellipse cx="800" cy="980" rx="740" ry="340" />
+          <ellipse cx="800" cy="980" rx="660" ry="280" />
+          <ellipse cx="800" cy="980" rx="580" ry="220" />
+        </g>
+      </svg>
+      <canvas class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="hero-top">
+        <p class="mono">Software Developer<br />GenAI &amp; Full‑Stack</p>
+        <p class="mono">Persistent Systems<br />Pune, India</p>
+        <p class="mono hero-status"><span class="pulse"></span>Currently: building agents<br />&amp; training for the next run</p>
+      </div>
+
+      <h1 class="hero-name">
+        <span class="hero-name-main" data-particles>PRAJWAL</span>
+        <span class="hero-name-sub">Lalpotu</span>
+      </h1>
+
+      <div class="hero-bottom">
+        <p class="hero-lede">
+          I build enterprise <strong>GenAI assistants</strong> by day, ship my own products by night,
+          and finish what I start — like <strong>23&nbsp;km on my 23rd birthday</strong>.
+          <em>Say it. Do it. Ship it.</em>
+        </p>
+        <figure class="hero-sticker" data-tilt data-cursor="Hi!">
+          <img fetchpriority="high" src="assets/img/portrait-studio.webp" alt="Portrait of Prajwal Lalpotu" width="480" height="480" decoding="async" />
+          <svg class="badge" viewBox="0 0 200 200" aria-hidden="true">
+            <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" /></defs>
+            <text><textPath href="#circ">SAY IT • DO IT • SHIP IT • SAY IT • DO IT • SHIP IT •</textPath></text>
+          </svg>
+        </figure>
+        <a href="#about" class="scroll-cue" data-cursor="Go">
+          <span class="mono">Scroll to start the run</span>
+          <span class="scroll-cue-line"><i></i></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= KM 03 · WARM-UP / ABOUT ================= -->
+    <section id="about" class="panel panel--paper" data-km="3">
+      <div class="wrap">
+        <p class="kicker"><span>KM 03</span> Warm‑up</p>
+        <h2 class="display" data-split>Hi, I'm Prajwal.<br /><em>Nice to meet you.</em></h2>
+
+        <div class="about-grid">
+          <p class="scrub" data-scrub>
+            I'm a software developer at Persistent Systems in Pune. I build GenAI assistants that answer real
+            questions for real employees, and I ship my own products end to end — idea, design, code, deploy,
+            and the launch video too. Off the keyboard I paint, edit videos, dance on stage, trek mountains
+            and run long distances. One rule ties it together: if I say I'll do something, it gets done.
+          </p>
+
+          <ul class="stats">
+            <li><b data-count-to="1.5" data-decimals="1">0</b><span>years at Persistent Systems</span></li>
+            <li><b data-count-to="5">0</b><span>hackathon &amp; startup podiums</span></li>
+            <li><b data-count-to="1">0</b><span>Springer paper, 1 copyright</span></li>
+            <li><b data-count-to="23">0</b><span>km on my 23rd birthday</span></li>
+          </ul>
+        </div>
+
+        <div class="pile-wrap">
+          <p class="pile-hint hand">psst — drag the photos around ↘</p>
+          <div class="pile" data-pile>
+            <figure class="polaroid" style="--d:1;--x:2%;--y:8%;--r:-8deg"><img src="assets/img/kurta-headphones.webp" alt="Prajwal smiling, headphones around his neck, at the Persistent campus" loading="lazy" width="540" height="720" decoding="async" /><figcaption class="hand">Persistent, Pune ☀</figcaption></figure>
+            <figure class="polaroid" style="--d:2;--x:20%;--y:30%;--r:6deg"><img src="assets/img/himalaya-trek.webp" alt="Prajwal on a Himalayan trek with snow peaks behind" loading="lazy" width="750" height="1000" decoding="async" /><figcaption class="hand">mountains reset me</figcaption></figure>
+            <figure class="polaroid" style="--d:3;--x:38%;--y:4%;--r:-3deg"><img src="assets/img/beach-selfie.webp" alt="Beach selfie with a big grin" loading="lazy" width="720" height="540" decoding="async" /><figcaption class="hand">sea breeze mode</figcaption></figure>
+            <figure class="polaroid" style="--d:4;--x:55%;--y:26%;--r:9deg"><img src="assets/img/persistent-wall.webp" alt="Prajwal in front of the Persistent Systems logo wall" loading="lazy" width="720" height="540" decoding="async" /><figcaption class="hand">#WeArePersistent</figcaption></figure>
+            <figure class="polaroid" style="--d:5;--x:72%;--y:6%;--r:-6deg"><img src="assets/img/stage-festival.webp" alt="Prajwal in traditional white attire, hands folded in namaste" loading="lazy" width="750" height="1000" decoding="async" /><figcaption class="hand">dressed for the stage</figcaption></figure>
+            <figure class="polaroid" style="--d:6;--x:82%;--y:34%;--r:4deg"><img src="assets/img/temple-smile.webp" alt="Prajwal smiling in a peacock-feather shirt" loading="lazy" width="405" height="720" decoding="async" /><figcaption class="hand">gratitude, always</figcaption></figure>
+            <figure class="polaroid" style="--d:7;--x:8%;--y:48%;--r:3deg"><img src="assets/img/coast-cliff.webp" alt="Prajwal on a cliff-top viewpoint above the sea" loading="lazy" width="540" height="720" decoding="async" /><figcaption class="hand">Konkan coast</figcaption></figure>
+            <figure class="polaroid" style="--d:8;--x:64%;--y:52%;--r:-10deg"><img src="assets/img/persistent-terrace.webp" alt="Prajwal on the terrace opposite the Persistent office" loading="lazy" width="540" height="720" decoding="async" /><figcaption class="hand">day one energy</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KM 07 · DAY JOB ================= -->
+    <section id="work" class="panel panel--ink" data-km="7">
+      <div class="wrap">
+        <p class="kicker"><span>KM 07</span> The day job</p>
+        <h2 class="display" data-split>Software Developer<br /><em>at Persistent Systems.</em></h2>
+        <p class="work-meta mono">Pune · 1.5 years · GenAI · Full‑stack · Observability</p>
+
+        <div class="work-grid">
+          <div class="work-demo" data-reveal>
+            <div class="chat" data-chat>
+              <div class="chat-head">
+                <span class="chat-avatar">AI</span>
+                <div><b>Employee Assistant</b><span class="mono">HR · IT · Teams</span></div>
+                <span class="chat-live mono"><i></i>live demo</span>
+              </div>
+              <div class="chat-body" data-chat-body></div>
+              <div class="chat-foot mono"><span data-chat-tag>Semantic Kernel · Azure AI Search</span></div>
+            </div>
+            <p class="demo-note mono">↑ A replay of the kinds of conversations the assistant handles. Mock data, real patterns.</p>
+          </div>
+
+          <div class="work-cases">
+            <article class="case" data-reveal>
+              <header><span class="case-num mono">01</span><h3>Enterprise AI Assistant</h3></header>
+              <p class="case-lede">A Microsoft Teams assistant that resolves <strong>90–95% of employee HR queries</strong> in a single bot, plus IT support.</p>
+              <ul>
+                <li>Function‑calling conversational flows with <b>Microsoft Semantic Kernel</b>.</li>
+                <li>Helped introduce <b>RAG on Azure AI Search</b> to ground answers in enterprise knowledge.</li>
+                <li>Proactive <b>nudge workflows</b> — new‑joiner greetings, training reminders, manager outreach via Microsoft Graph.</li>
+                <li>A <b>Power Automate</b> email‑indexing pipeline so recent emails become retrievable context.</li>
+                <li>Instrumented with <b>OpenTelemetry + Application Insights</b>.</li>
+              </ul>
+              <div class="tags"><span>Semantic Kernel</span><span>RAG</span><span>Azure AI Search</span><span>Graph API</span><span>Power Automate</span></div>
+            </article>
+
+            <article class="case" data-reveal>
+              <header><span class="case-num mono">02</span><h3>Learning Experience Platform</h3></header>
+              <p class="case-lede">Built the in‑house learning platform <strong>from scratch</strong>, replacing a third‑party tool and saving significant annual licence costs.</p>
+              <ul>
+                <li>Shipped <b>Home, Learning Path, Groups and Streaks</b> end to end — routing, state, API integration.</li>
+                <li>Added OpenTelemetry observability and supported it through production release.</li>
+              </ul>
+              <div class="tags"><span>React</span><span>TypeScript</span><span>Material UI</span><span>OpenTelemetry</span></div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-label="Toolkit">
+        <div class="marquee-row" data-marquee="1">
+          <span>Semantic Kernel</span><span>RAG</span><span>Azure AI Search</span><span>LLM function calling</span><span>Claude Code Skills</span><span>Prompt Engineering</span><span>TypeScript</span><span>Python</span><span>JavaScript</span>
+        </div>
+        <div class="marquee-row marquee-row--alt" data-marquee="-1">
+          <span>React</span><span>React Native</span><span>Expo</span><span>FastAPI</span><span>Node.js</span><span>Flask</span><span>MongoDB</span><span>MySQL</span><span>OpenTelemetry</span><span>Docker</span><span>Playwright</span><span>pytest</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KM 11 · BUILDS (horizontal) ================= -->
+    <section id="projects" class="panel panel--ink2 hs" data-km="11">
+      <div class="hs-track">
+        <div class="hs-intro">
+          <p class="kicker"><span>KM 11</span> Builds</p>
+          <h2 class="display" data-split>Side projects,<br /><em>actually shipped.</em></h2>
+          <p class="hs-intro-copy">Live apps with real users, an open‑source agent skill, and research‑grade computer vision. Designed, built and deployed end to end.</p>
+          <p class="mono hs-hint">Keep scrolling →</p>
+        </div>
+
+        <!-- Hishob -->
+        <article class="proj" style="--accent:#ffb020">
+          <div class="proj-info">
+            <span class="proj-num mono">01 / 04</span>
+            <h3>Hishob</h3>
+            <p class="proj-type mono">Shop management for small businesses</p>
+            <p>A mobile + web (PWA) app for shop onboarding, staff attendance, a staff payment book, customer dues and a daily cash register with audited closing.</p>
+            <ul class="proj-points">
+              <li>Backend‑enforced roles — Owner, Manager, Worker — with multi‑shop support.</li>
+              <li>Money in <b>integer paise</b> with revision checks: concurrent edits conflict, never overwrite.</li>
+              <li>Argon2id, HttpOnly sessions, SecureStore. English, हिन्दी, मराठी.</li>
+            </ul>
+            <div class="tags"><span>Expo</span><span>React Native</span><span>TypeScript</span><span>FastAPI</span><span>MongoDB</span></div>
+            <div class="proj-links">
+              <a href="https://hishob-blond.vercel.app/" target="_blank" rel="noopener" class="btn" data-cursor="Open">Live app ↗</a>
+              <a href="https://github.com/vapinnovex/Hisab" target="_blank" rel="noopener" class="btn btn--ghost" data-cursor="Code">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="proj-visual">
+            <div class="phone">
+              <div class="phone-notch"></div>
+              <div class="ph-top"><span class="mono">Hishob</span><span class="ph-lang mono">EN · हिं · मरा</span></div>
+              <p class="ph-label mono">Today's register</p>
+              <p class="ph-amount">₹<span data-ticker="12480">12,480</span></p>
+              <div class="ph-rows">
+                <div><span>Cash in</span><b class="up">+ ₹18,200</b></div>
+                <div><span>Staff payments</span><b>− ₹4,500</b></div>
+                <div><span>Customer dues</span><b>− ₹1,220</b></div>
+              </div>
+              <div class="ph-roles"><span class="on">Owner</span><span>Manager</span><span>Worker</span></div>
+              <div class="ph-close mono">✓ Closing audited · rev 42</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Promo-Pilot -->
+        <article class="proj" style="--accent:#a78bfa">
+          <div class="proj-info">
+            <span class="proj-num mono">02 / 04</span>
+            <h3>Promo‑Pilot</h3>
+            <p class="proj-type mono">Open‑source Claude Code skill · MIT</p>
+            <p>Turns a website link, a code project or a short description into a finished promo video — voiceover, captions and a thumbnail included.</p>
+            <ul class="proj-points">
+              <li>Multi‑stage agentic pipeline: gather → storyboard approval → build → automated review → iterate.</li>
+              <li>Guided, Quick and Auto modes.</li>
+              <li>Automated checks for length, loudness, voice‑to‑script match, caption accuracy — and guardrails against invented claims.</li>
+            </ul>
+            <div class="tags"><span>Claude Code</span><span>HyperFrames</span><span>Node.js</span><span>ffmpeg</span><span>Python</span></div>
+            <div class="proj-links">
+              <a href="https://github.com/Prajwallalpotu/promo-pilot" target="_blank" rel="noopener" class="btn" data-cursor="Code">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="proj-visual">
+            <div class="pipeline">
+              <div class="pl-screen">
+                <div class="pl-frame"><span class="pl-title">Ship faster.</span><span class="pl-cap mono">“Meet the app that runs your shop.”</span></div>
+                <div class="pl-timeline"><span class="pl-head"><i></i></span><span></span><span></span><span></span><span></span><span></span></div>
+              </div>
+              <ol class="pl-steps mono">
+                <li>Gather</li><li>Storyboard</li><li>Build</li><li>Review</li><li>Ship</li>
+              </ol>
+            </div>
+          </div>
+        </article>
+
+        <!-- Routine -->
+        <article class="proj" style="--accent:#d9ff43">
+          <div class="proj-info">
+            <span class="proj-num mono">03 / 04</span>
+            <h3>Routine</h3>
+            <p class="proj-type mono">Local‑first productivity</p>
+            <p>An offline‑first web and mobile app for daily task management, progress tracking and reusable multi‑section timers. Built because I needed it for my own training blocks.</p>
+            <ul class="proj-points">
+              <li>Works with zero network — your data stays on your device.</li>
+              <li>Multi‑section timers you save once and reuse every day.</li>
+            </ul>
+            <div class="tags"><span>Expo</span><span>React Native</span><span>TypeScript</span></div>
+            <div class="proj-links">
+              <a href="https://routine-app-pi-inky.vercel.app/" target="_blank" rel="noopener" class="btn" data-cursor="Open">Live app ↗</a>
+            </div>
+          </div>
+          <div class="proj-visual">
+            <div class="routine">
+              <div class="rings-wrap">
+              <svg viewBox="0 0 200 200" class="rings" aria-hidden="true">
+                <circle cx="100" cy="100" r="84" class="ring-bg" /><circle cx="100" cy="100" r="84" class="ring r1" />
+                <circle cx="100" cy="100" r="64" class="ring-bg" /><circle cx="100" cy="100" r="64" class="ring r2" />
+                <circle cx="100" cy="100" r="44" class="ring-bg" /><circle cx="100" cy="100" r="44" class="ring r3" />
+              </svg>
+              <div class="routine-time mono" data-routine-time>25:00</div>
+              </div>
+              <ul class="routine-list">
+                <li class="done">Warm‑up · 10 min</li>
+                <li class="done">Intervals · 6 × 400 m</li>
+                <li>Cool‑down · 8 min</li>
+                <li>Stretch · 5 min</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- UrbanFix -->
+        <article class="proj" style="--accent:#ff4b1f">
+          <div class="proj-info">
+            <span class="proj-num mono">04 / 04</span>
+            <h3>UrbanFix</h3>
+            <p class="proj-type mono">Pothole detection &amp; reporting · B.E. project</p>
+            <p>Detects potholes from images with YOLOv8, logs the location, emails reports to municipal authorities and lets citizens track their complaints.</p>
+            <ul class="proj-points">
+              <li>Published at <b>ICT4SD 2025</b> (Springer) and <b>copyright registered</b> with the Government of India.</li>
+            </ul>
+            <div class="tags"><span>React</span><span>Flask</span><span>MongoDB</span><span>YOLOv8</span></div>
+            <div class="proj-links">
+              <a href="https://urban-fix.vercel.app/login" target="_blank" rel="noopener" class="btn" data-cursor="Open">Live app ↗</a>
+              <a href="#research" class="btn btn--ghost" data-cursor="Go">The paper ↓</a>
+            </div>
+          </div>
+          <div class="proj-visual">
+            <div class="detect">
+              <div class="road"><i class="lane"></i><i class="hole h1"></i><i class="hole h2"></i></div>
+              <div class="bbox b1"><span class="mono">pothole 0.94</span></div>
+              <div class="bbox b2"><span class="mono">pothole 0.88</span></div>
+              <div class="scanline"></div>
+              <div class="detect-foot mono"><span>📍 18.5918° N, 73.7389° E</span><span class="ok">● Report emailed</span></div>
+            </div>
+          </div>
+        </article>
+
+        <div class="hs-more">
+          <p class="kicker"><span>+</span> Also shipped</p>
+          <ul class="more-list">
+            <li><a href="https://the-last-10-minutes.vercel.app" target="_blank" rel="noopener" data-cursor="Play"><span>The Last 10 Minutes</span><em class="mono">multiplayer game</em><i>↗</i></a></li>
+            <li><a href="https://clothview.vercel.app" target="_blank" rel="noopener" data-cursor="Open"><span>ClothView</span><em class="mono">web app</em><i>↗</i></a></li>
+            <li><a href="https://art-gallery-smoky.vercel.app" target="_blank" rel="noopener" data-cursor="Open"><span>Art Gallery</span><em class="mono">web app</em><i>↗</i></a></li>
+            <li><a href="https://lalpotu-collection.vercel.app" target="_blank" rel="noopener" data-cursor="Open"><span>Lalpotu Collection</span><em class="mono">storefront</em><i>↗</i></a></li>
+            <li><a href="https://prajwallalpotu.github.io/Dice-Game/" target="_blank" rel="noopener" data-cursor="Roll"><span>Dice Game</span><em class="mono">test your luck</em><i>↗</i></a></li>
+          </ul>
+          <a href="https://github.com/Prajwallalpotu" target="_blank" rel="noopener" class="btn" data-cursor="Code">Everything on GitHub ↗</a>
+        </div>
+      </div>
+      <div class="hs-progress" aria-hidden="true"><i></i></div>
+    </section>
+
+    <!-- ================= KM 15 · PODIUM ================= -->
+    <section id="podium" class="panel panel--paper" data-km="15">
+      <div class="wrap">
+        <p class="kicker"><span>KM 15</span> Podium</p>
+        <h2 class="display" data-split>Hackathons are my<br /><em>sprint intervals.</em></h2>
+        <p class="section-lede">Short, brutal, and the best way I know to go from a blank page to a working demo in front of judges. A few of the medals:</p>
+
+        <div class="medals" data-medals>
+          <article class="medal" style="--c:#ff4b1f">
+            <div class="medal-card">
+              <img src="assets/img/cursor-technothon.webp" alt="Receiving the ₹30,000 cheque at the Cursor AI Technothon" loading="lazy" width="700" height="620" decoding="async" />
+              <div class="medal-body">
+                <span class="mono medal-place">1st runner‑up · 2025</span>
+                <b class="medal-num">₹<span data-count-to="30000" data-locale>0</span></b>
+                <h3>Cursor AI Technothon</h3>
+                <p>Persistent Systems. A 3‑person team, from idea selection through implementation to the final pitch.</p>
+              </div>
+            </div>
+          </article>
+          <article class="medal" style="--c:#d9ff43">
+            <div class="medal-card">
+              <div class="medal-art medal-art--semi" aria-hidden="true"><span>;</span><span>;</span><span>;</span></div>
+              <div class="medal-body">
+                <span class="mono medal-place">Spot Award · 24 hrs</span>
+                <b class="medal-num">₹<span data-count-to="10000" data-locale>0</span></b>
+                <h3>Semicolons Hackathon</h3>
+                <p>Persistent Systems' 24‑hour hackathon. Spot Award and prize money with an 8‑member team.</p>
+              </div>
+            </div>
+          </article>
+          <article class="medal" style="--c:#7aa7ff">
+            <div class="medal-card">
+              <img src="assets/img/algoarena.webp" alt="AlgoArena 2025 winners holding their prizes" loading="lazy" class="pos-top" width="444" height="700" decoding="async" />
+              <div class="medal-body">
+                <span class="mono medal-place">1st place · 2025</span>
+                <b class="medal-num">#<span data-count-to="1">0</span></b>
+                <h3>AlgoArena</h3>
+                <p>I²IT Pune. Three rounds of competitive coding and pitching, with cash prize.</p>
+              </div>
+            </div>
+          </article>
+          <article class="medal" style="--c:#ffb020">
+            <div class="medal-card">
+              <div class="medal-art medal-art--rocket" aria-hidden="true"><span>₹1L</span></div>
+              <div class="medal-body">
+                <span class="mono medal-place">Investment offer · 2024</span>
+                <b class="medal-num">₹<span data-count-to="100000" data-locale>0</span></b>
+                <h3>Start‑Up Surge</h3>
+                <p>The college's first inter‑college startup event. Our volunteer‑matching platform <b>ImpactConnect</b> was the only team selected for investment of up to ₹1 lakh.</p>
+              </div>
+            </div>
+          </article>
+          <article class="medal" style="--c:#2ee6a6">
+            <div class="medal-card">
+              <div class="medal-art medal-art--top3" aria-hidden="true"><span>3</span><span>3</span></div>
+              <div class="medal-body">
+                <span class="mono medal-place">Top 3 · ₹10K prize · two years</span>
+                <b class="medal-num">Top&nbsp;<span data-count-to="3">0</span></b>
+                <h3>Entrepreneurship Challenge</h3>
+                <p>Top three in both my 3rd and 4th year of engineering — and <b>₹10,000 prize money each year</b>.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="hand medal-hint">give the medals a swing ↑</p>
+      </div>
+    </section>
+
+    <!-- ================= KM 18 · ON RECORD ================= -->
+    <section id="research" class="panel panel--ink" data-km="18">
+      <div class="wrap">
+        <p class="kicker"><span>KM 18</span> On record</p>
+        <h2 class="display" data-split>Published by Springer.<br /><em>Registered by law.</em></h2>
+        <p class="section-lede">UrbanFix started as our B.E. project. It ended up as a peer‑reviewed paper and a registered copyright — with my teammates Ashwini Jarali, Sanskruti Lad, Snehal Kavathekar and Shreya Jadhav.</p>
+
+        <div class="docs">
+          <article class="doc doc--paper" data-reveal>
+            <div class="doc-img" data-tilt>
+              <img src="assets/img/springer-ict4sd-certificate.webp" alt="ICT4SD 2025 certificate for the paper UrbanFix AI" loading="lazy" width="691" height="1000" decoding="async" />
+            </div>
+            <div class="doc-meta">
+              <span class="mono doc-kind">Research paper · Springer</span>
+              <h3>“UrbanFix AI: Smart Reporting System for Road Safety and Management”</h3>
+              <dl>
+                <div><dt class="mono">Venue</dt><dd>10th International Conference on ICT for Sustainable Development (ICT4SD), Goa</dd></div>
+                <div><dt class="mono">Dates</dt><dd>17–19 July 2025</dd></div>
+                <div><dt class="mono">Status</dt><dd>Selected for publication with Springer</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="doc doc--copyright" data-reveal>
+            <div class="cr-card" data-tilt>
+              <div class="cr-head">
+                <span class="cr-seal" aria-hidden="true">©</span>
+                <div><b>Copyright Certificate</b><span class="mono">Copyright Office · Government of India</span></div>
+              </div>
+              <p class="cr-title">Smart Pothole Reporting System for Road Safety and Management</p>
+              <div class="cr-grid mono">
+                <div><span>Registration no.</span><b>LD‑20250168160</b></div>
+                <div><span>Diary no.</span><b>10905/2025‑CO/L</b></div>
+                <div><span>Filed</span><b>24 Mar 2025</b></div>
+                <div><span>Registered</span><b>15 Jul 2025</b></div>
+              </div>
+              <p class="cr-desc">Detects and reports potholes using YOLOv8, logs GPS data and sends email alerts to authorities.</p>
+              <div class="cr-stamp" aria-hidden="true"><span>Registered</span><small>LD‑20250168160</small></div>
+            </div>
+            <div class="doc-meta">
+              <span class="mono doc-kind">Copyright · Literary / software work</span>
+              <h3>My idea, on the national register.</h3>
+              <p>Co‑author and co‑owner of the registered work behind UrbanFix.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KM 21 · OFF THE CLOCK ================= -->
+    <section id="life" class="panel panel--paper" data-km="21">
+      <div class="wrap">
+        <p class="kicker"><span>KM 21</span> Off the clock</p>
+        <h2 class="display" data-split>What I think,<br /><em>I go and do.</em></h2>
+
+        <div class="bento">
+          <!-- 23 km -->
+          <article class="tile tile--run" data-reveal>
+            <img src="assets/img/run-23km.webp" alt="Running vest painted 'Running 23 km — Done' with headphones" loading="lazy" width="675" height="900" decoding="async" />
+            <div class="tile-body">
+              <span class="mono tile-kicker">Birthday run</span>
+              <h3><span class="big">23&nbsp;km</span> on my 23rd birthday.</h3>
+              <p>I said it out loud, then trained for twelve weeks to earn it. Painted the vest myself.</p>
+              <ol class="weeks" aria-label="12 weeks of training">
+                <li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li><li>7</li><li>8</li><li>9</li><li>10</li><li>11</li><li>12</li><li class="goal">23K</li>
+              </ol>
+            </div>
+          </article>
+
+          <!-- Devils Circuit -->
+          <article class="tile tile--devil" data-reveal data-cursor="Flex">
+            <div class="devil-stack" data-cycle>
+              <img src="assets/img/devils-circuit-finisher.webp" alt="Flexing on the Devil Slayer finisher stage, Pune" loading="lazy" class="is-on" width="666" height="1000" decoding="async" />
+              <img src="assets/img/devils-circuit-flex.webp" alt="Flexing out of the ice-water obstacle" loading="lazy" width="1000" height="667" decoding="async" />
+              <img src="assets/img/devils-circuit-medal.webp" alt="Wearing the Devils Circuit finisher medal" loading="lazy" width="750" height="1000" decoding="async" />
+            </div>
+            <div class="tile-body tile-body--over">
+              <span class="mono tile-kicker">Obstacle race · Pune · Nov 2026</span>
+              <h3>Devils Circuit — <em>finisher.</em></h3>
+            </div>
+          </article>
+
+          <!-- 100 days pushups -->
+          <article class="tile tile--push" data-reveal>
+            <div class="push-head">
+              <span class="mono tile-kicker">Discipline, hand‑drawn</span>
+              <h3>100 days × 100 push‑ups.<br /><span class="dim">30 days × 30 pull‑ups.</span></h3>
+            </div>
+            <div class="push-body">
+              <div class="xgrid" data-xgrid aria-label="100 days crossed off"></div>
+              <ul class="excuses hand">
+                <li>I'm tired</li><li>It's too cold</li><li>It's too hot</li><li>It's too late</li><li>It's raining</li>
+                <li class="go">LET'S GO</li>
+              </ul>
+            </div>
+            <a class="push-peek mono" href="assets/img/pushup-pullup-chart.webp" target="_blank" rel="noopener" data-cursor="View">See the real chart ↗</a>
+          </article>
+
+          <!-- Paint -->
+          <article class="tile tile--paint" data-reveal>
+            <canvas class="paint-canvas" data-paint aria-label="Drawing canvas — click and drag to paint"></canvas>
+            <div class="tile-body tile-body--paint">
+              <span class="mono tile-kicker">I paint</span>
+              <h3>Your turn. <em>Draw something.</em></h3>
+              <div class="paint-tools">
+                <button class="swatch on" style="--s:#ff4b1f" data-color="#ff4b1f" aria-label="Orange"></button>
+                <button class="swatch" style="--s:#0c0b0a" data-color="#0c0b0a" aria-label="Ink"></button>
+                <button class="swatch" style="--s:#3b6cff" data-color="#3b6cff" aria-label="Blue"></button>
+                <button class="swatch" style="--s:#2ee6a6" data-color="#2ee6a6" aria-label="Green"></button>
+                <button class="swatch" style="--s:#ffb020" data-color="#ffb020" aria-label="Yellow"></button>
+                <button class="paint-clear mono" data-clear>Clear</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Video creator -->
+          <article class="tile tile--video" data-reveal>
+            <div class="vid">
+              <div class="vid-screen"><span class="vid-play">▶</span><span class="vid-title">Cut. Grade. Publish.</span></div>
+              <div class="vid-tl"><span class="vid-head"><i></i></span><span style="--w:22%"></span><span style="--w:14%"></span><span style="--w:30%"></span><span style="--w:18%"></span></div>
+              <div class="vid-tl vid-tl--audio"><span style="--w:60%"></span><span style="--w:30%"></span></div>
+            </div>
+            <div class="tile-body">
+              <span class="mono tile-kicker">Content creator · video editor</span>
+              <h3>I make videos, <em>end to end.</em></h3>
+              <div class="social-btns">
+                <a class="btn" href="https://www.youtube.com/@prajwal_lalpotu" target="_blank" rel="noopener" data-cursor="Watch">YouTube ↗</a>
+                <a class="btn btn--ghost" href="https://www.instagram.com/prajwal_lalpotu/" target="_blank" rel="noopener" data-cursor="Follow">Instagram ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Dance -->
+          <article class="tile tile--dance" data-reveal>
+            <img src="assets/img/stage-festival.webp" alt="Prajwal in festival attire, hands folded" loading="lazy" width="750" height="1000" decoding="async" />
+            <div class="tile-body tile-body--over">
+              <span class="mono tile-kicker">Stage</span>
+              <h3>Dancer. <em>Annual fests, prizes, the whole show.</em></h3>
+            </div>
+          </article>
+
+          <!-- Trek -->
+          <article class="tile tile--trek" data-reveal>
+            <img src="assets/img/himalaya-trek.webp" alt="Himalayan trek, snow-capped peaks" loading="lazy" width="750" height="1000" decoding="async" />
+            <div class="tile-body tile-body--over">
+              <span class="mono tile-kicker">Trekker</span>
+              <h3>Higher altitude, <em>clearer head.</em></h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KM 23 · FINISH ================= -->
+    <section id="finish" class="finish" data-km="23">
+      <div class="wrap finish-wrap">
+        <p class="kicker kicker--ink"><span>KM 23</span> Finish line</p>
+        <h2 class="finish-title" data-split>Let's build<br />something <em>worth</em><br />finishing.</h2>
+
+        <button class="tape" data-tape data-cursor="Break it" aria-label="Break the finish tape">
+          <span class="tape-l"><i>FINISH · FINISH · FINISH · FINISH · FINISH · FINISH ·</i></span>
+          <span class="tape-r"><i>FINISH · FINISH · FINISH · FINISH · FINISH · FINISH ·</i></span>
+        </button>
+
+        <div class="contact">
+          <button class="email" data-copy="prajwal.lalpotu@gmail.com" data-cursor="Copy">
+            <span class="email-text">prajwal.lalpotu@gmail.com</span>
+            <span class="email-tip mono" data-copy-tip>click to copy</span>
+          </button>
+          <ul class="socials">
+            <li><a href="https://www.linkedin.com/in/prajwal-lalpotu" target="_blank" rel="noopener" data-cursor="Connect">LinkedIn ↗</a></li>
+            <li><a href="https://github.com/Prajwallalpotu" target="_blank" rel="noopener" data-cursor="Code">GitHub ↗</a></li>
+            <li><a href="https://leetcode.com/u/Prajwallalpotu/" target="_blank" rel="noopener" data-cursor="Grind">LeetCode ↗</a></li>
+            <li><a href="https://www.youtube.com/@prajwal_lalpotu" target="_blank" rel="noopener" data-cursor="Watch">YouTube ↗</a></li>
+            <li><a href="https://www.instagram.com/prajwal_lalpotu/" target="_blank" rel="noopener" data-cursor="Follow">Instagram ↗</a></li>
+            <li><a href="assets/Prajwal_Lalpotu_Resume.pdf" download data-cursor="PDF">Resume ↓</a></li>
+          </ul>
+        </div>
+      </div>
+      <footer class="footer mono">
+        <span>© <span data-year>2026</span> Prajwal Lalpotu</span>
+        <span>Designed &amp; hand‑coded in Pune. No templates.</span>
+        <span>Press <span class="kbd">⌘K</span> for shortcuts</span>
+      </footer>
+    </section>
+  </main>
+
+  <!-- ============ COMMAND PALETTE ============ -->
+  <div class="palette" data-palette hidden>
+    <div class="palette-backdrop" data-close-palette></div>
+    <div class="palette-box" role="dialog" aria-modal="true" aria-label="Command menu">
+      <input class="palette-input" type="text" placeholder="Where to? Try “projects”, “resume”, “confetti”…" aria-label="Search commands" autocomplete="off" />
+      <ul class="palette-list" role="listbox"></ul>
+      <div class="palette-foot mono"><span>↑↓ navigate</span><span>↵ select</span><span>esc close</span></div>
+    </div>
+  </div>
+
+  <canvas class="confetti" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="toast mono" data-toast role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
