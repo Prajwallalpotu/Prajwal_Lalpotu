@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Prajwal Lalpotu — Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=block" rel="stylesheet" />
+<style>
+  @page { size: A4; margin: 9mm 11mm 8mm; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: "Lato", "Helvetica Neue", Arial, sans-serif; font-size: 9.1pt; line-height: 1.31; color: #1d1d1f; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  a { color: #2f6fdb; text-decoration: underline; text-underline-offset: 1.5px; }
+  .name { display: flex; align-items: center; gap: 12px; margin: 0; font-size: 21pt; font-weight: 900; color: #1c3d6b; letter-spacing: 0.01em; line-height: 1; }
+  .name::after { content: ""; flex: 1; height: 1.6px; background: #9fb4d3; }
+  .title { margin: 5px 0 2px; font-size: 11pt; font-weight: 700; color: #1c3d6b; }
+  .contact { margin: 0; font-size: 8.9pt; color: #333; }
+  .contact span.sep { color: #8a8a8a; margin: 0 4px; }
+  h2 { margin: 7px 0 3px; padding-bottom: 2px; font-size: 10.3pt; font-weight: 900; color: #1c3d6b; letter-spacing: 0.04em; text-transform: uppercase; border-bottom: 1.6px solid #9fb4d3; }
+  p { margin: 0; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .co { margin: 3px 0 1px; }
+  .proj { margin: 4px 0 0; }
+  .proj:first-of-type { margin-top: 2px; }
+  b, strong { font-weight: 700; }
+  .stack { color: #555; font-style: italic; font-weight: 400; font-size: 8.7pt; margin-left: 6px; }
+  .links { font-size: 8.8pt; white-space: nowrap; }
+  ul { margin: 1px 0 0; padding-left: 14px; }
+  li { margin: 0.6px 0; padding-left: 1px; }
+  li::marker { color: #1c3d6b; }
+  .skills p { margin: 0.8px 0; }
+  .muted { color: #555; }
+</style>
+</head>
+<body>
+  <h1 class="name">PRAJWAL LALPOTU</h1>
+  <p class="title">Software Developer | GenAI &amp; Full-Stack Development</p>
+  <p class="contact">
+    Pune, India<span class="sep">|</span>+91 9022445933<span class="sep">|</span><a href="mailto:prajwal.lalpotu@gmail.com">prajwal.lalpotu@gmail.com</a><span class="sep">|</span><a href="https://www.linkedin.com/in/prajwal-lalpotu">LinkedIn</a><span class="sep">|</span><a href="https://github.com/Prajwallalpotu">GitHub</a><span class="sep">|</span><a href="https://prajwallalpotu.github.io/Prajwal_Lalpotu/">Portfolio</a><span class="sep">|</span><a href="https://leetcode.com/u/Prajwallalpotu/">LeetCode</a>
+  </p>
+
+  <h2>Profile</h2>
+  <p>Software Developer with 1.5 years at Persistent Systems building enterprise GenAI assistants and production web applications. Ships RAG and agentic workflows with Microsoft Semantic Kernel and Azure AI Search, and full-stack products with React, React Native, TypeScript and FastAPI. Springer-published, with five hackathon and startup podium finishes.</p>
+
+  <h2>Experience</h2>
+  <div class="row co"><p><b>Persistent Systems, Pune</b> | Software Developer</p></div>
+  <p><b>Enterprise AI Assistant</b> <span class="muted">(Microsoft Teams, Semantic Kernel, Azure AI Search)</span></p>
+  <ul>
+    <li>Built features for an in-house Teams AI assistant that resolves 90–95% of employee HR queries in a single bot, plus IT support.</li>
+    <li>Designed proactive nudge and scheduled workflows (new-joiner greetings, training reminders, manager outreach) via Graph API.</li>
+    <li>Built function-calling flows with Semantic Kernel and helped introduce RAG on Azure AI Search for grounded answers.</li>
+    <li>Built a Power Automate email-indexing pipeline so selected emails are retrievable as recent context for user queries.</li>
+    <li>Instrumented the assistant with OpenTelemetry and Azure Application Insights for monitoring.</li>
+  </ul>
+  <p style="margin-top:3px"><b>Learning Experience Platform</b> <span class="muted">(React.js, TypeScript, Material UI)</span></p>
+  <ul>
+    <li>Built the in-house learning platform from scratch, replacing a third-party tool and saving significant annual licence costs.</li>
+    <li>Delivered Home, Learning Path, Groups and Streak features end to end — routing, state management and API integration.</li>
+    <li>Added OpenTelemetry observability and supported the platform through its production release.</li>
+  </ul>
+
+  <h2>Projects</h2>
+  <div class="proj">
+    <div class="row"><p><b>Hishob – Shop Management App for Small Businesses</b><span class="stack">Expo, React Native, TypeScript, FastAPI, MongoDB</span></p><p class="links"><a href="https://hishob-blond.vercel.app/">Live</a> | <a href="https://github.com/vapinnovex/Hisab">GitHub</a></p></div>
+    <ul>
+      <li>Mobile + web (PWA) app for shop onboarding, attendance, staff payments, customer dues and an audited daily cash register.</li>
+      <li>Backend-enforced roles (Owner, Manager, Worker), multi-shop support and English, Hindi and Marathi localisation.</li>
+      <li>Money model on integer paise with revision checks, so concurrent edits return a conflict instead of overwriting data.</li>
+      <li>Argon2id hashing, HttpOnly sessions and SecureStore tokens; tested with pytest against MongoDB and Playwright across roles.</li>
+    </ul>
+  </div>
+  <div class="proj">
+    <div class="row"><p><b>Promo-Pilot – Open-Source Claude Code Skill for Promo Videos</b><span class="stack">Claude Code, HyperFrames, Node.js, ffmpeg, Python</span></p><p class="links"><a href="https://github.com/Prajwallalpotu/promo-pilot">GitHub</a></p></div>
+    <ul>
+      <li>MIT-licensed skill that turns a link, project or short description into a finished promo video with voiceover and captions.</li>
+      <li>Agentic pipeline: gather → storyboard approval → build → automated review → iterate, in Guided, Quick and Auto modes.</li>
+      <li>Automated checks for length, loudness, voice-to-script match and caption accuracy, plus guardrails against invented claims.</li>
+    </ul>
+  </div>
+  <div class="proj">
+    <div class="row"><p><b>Routine – Local-First Productivity App</b><span class="stack">Expo, React Native, TypeScript</span></p><p class="links"><a href="https://routine-app-pi-inky.vercel.app/">Live</a></p></div>
+    <ul>
+      <li>Offline-first web and mobile app for daily tasks, progress tracking and reusable multi-section timers.</li>
+    </ul>
+  </div>
+  <div class="proj">
+    <div class="row"><p><b>UrbanFix – Pothole Detection and Reporting (B.E. Project)</b><span class="stack">React.js, Flask, MongoDB, YOLOv8</span></p><p class="links"><a href="https://urban-fix.vercel.app/login">Live</a></p></div>
+    <ul>
+      <li>YOLOv8 pothole detection with GPS logging, emailed reports to municipal authorities and complaint tracking.</li>
+    </ul>
+  </div>
+
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <p><b>GenAI &amp; Agentic AI:</b> Microsoft Semantic Kernel, RAG, Azure AI Search, LLM function calling, Prompt Engineering, Claude Code Skills</p>
+    <p><b>Languages &amp; Frontend:</b> TypeScript, JavaScript, Python · React.js, React Native, Expo, Material UI, HTML, CSS</p>
+    <p><b>Backend &amp; Databases:</b> FastAPI, Node.js, Express.js, Flask, Microsoft Graph API, MongoDB, MySQL</p>
+    <p><b>Cloud, Testing &amp; Tools:</b> Azure App Insights, OpenTelemetry, Power Automate, Docker, Playwright, pytest, Git, Claude Code</p>
+  </div>
+
+  <h2>Publications &amp; Intellectual Property</h2>
+  <ul>
+    <li><b>Paper:</b> “UrbanFix AI: Smart Reporting System for Road Safety and Management” — ICT4SD 2025, Goa (Springer).</li>
+    <li><b>Copyright:</b> “Smart Pothole Reporting System for Road Safety and Management” — Govt. of India, Reg. LD-20250168160.</li>
+  </ul>
+
+  <h2>Achievements</h2>
+  <ul>
+    <li><b>Cursor AI Technothon, Persistent Systems (2025):</b> 1st runner-up (2nd place) and ₹30,000 prize, 3-member team, idea to final pitch.</li>
+    <li><b>Semicolons 24-Hour Hackathon, Persistent Systems:</b> Spot Award and ₹10,000 prize in an 8-member team.</li>
+    <li><b>AlgoArena College Hackathon (2025):</b> 1st place and cash prize in a three-round coding and pitching competition.</li>
+    <li><b>Start-Up Surge (2024):</b> only team selected for investment of up to ₹1 lakh, for ImpactConnect (volunteer matching).</li>
+    <li><b>Entrepreneurship Challenge:</b> Top 3 in both 3rd and 4th year of engineering, with ₹10,000 prize money each year.</li>
+  </ul>
+
+  <h2>Education &amp; Certification</h2>
+  <p><b>B.E. in Computer Engineering,</b> International Institute of Information Technology (I²IT), Pune | CGPA 8.30</p>
+  <p><b>IBM RAG and Agentic AI Professional Certificate</b>, Coursera (in progress, 5 of 10 courses completed)</p>
+
+  <h2>Beyond Work</h2>
+  <p>Ran 23 km on my 23rd birthday (12 weeks of training) · Devils Circuit finisher · stage dancer · painter · video editor &amp; creator · trekker</p>
+</body>
+</html>
